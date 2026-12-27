@@ -1,3 +1,5 @@
+**[中文](README.md) | [English](README.en.md)**
+
 # 图床工具 (Image Hosting Tool)
 
 [![GitHub stars](https://img.shields.io/github/stars/weiruankeji2025/weiruan-image)](https://github.com/weiruankeji2025/weiruan-image)
